@@ -1,0 +1,606 @@
+/* ===================== */
+/* Banner */
+/* ===================== */
+.about-banner {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.about-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: bannerZoom 18s ease-in-out infinite;
+  filter: brightness(1) saturate(1.1);
+  transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+@keyframes bannerZoom {
+  0% { transform: scale(1.05); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1.05); }
+}
+
+.about-banner:hover .about-banner-img {
+  transform: scale(1.1);
+  filter: brightness(1.05) saturate(1.2);
+}
+
+.about-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.65), rgba(0,0,0,0.2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  color: #fff;
+  animation: overlayFade 1.8s ease forwards;
+}
+
+@keyframes overlayFade {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.about-banner-overlay h1 {
+  font-family: 'Merriweather', serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 1.4px;
+  line-height: 1.4;
+  color: #f9f9f9;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.55), 0 0 10px rgba(255,255,255,0.15);
+}
+
+.about-banner-overlay p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.6;
+  color: #f2f2f2;
+  max-width: 650px;
+  margin-top: 12px;
+  opacity: 0.93;
+  animation-delay: 0.5s;
+  text-shadow: 0 1.5px 5px rgba(0,0,0,0.45), 0 0 6px rgba(255,255,255,0.1);
+}
+
+/* ===================== */
+/* Breadcrumb */
+/* ===================== */
+.breadcrumb-container {
+  width: 100%;
+  background: #fff;        /* optional, if you want a white strip */
+  padding: 20px 30px;         /* top/bottom spacing */
+}
+.breadcrumb-inner {
+  max-width: 1200px;       /* match all other sections */
+  margin: 0 auto;          /* center within page */
+  padding: 0 24px;         /* same side padding */
+  text-align: left;
+  box-sizing: border-box;
+}
+
+
+.breadcrumb-list {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+
+.breadcrumb-link {
+  color: #0077b6;
+  text-decoration: none;
+}
+
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-current {
+  color: #111;
+  font-weight: 600;
+}
+/* ===================== */
+/* Two Column Section */
+/* ===================== */
+.about-two-column {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 10px auto;
+  padding: 0 24px;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 3rem; 
+}
+
+.about-two-column-image {
+  flex: 1 1 45%;
+}
+
+.about-two-column-image img {
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease;
+}
+
+.about-two-column-text {
+  flex: 1 1 50%;
+}
+
+.about-pre-heading {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #153245;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 6px;
+}
+
+.about-two-column-text h2 {
+     font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin: 0;
+    color: #111;
+}
+
+.about-two-column-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 14px;
+}
+
+/* Small CTA Button */
+.about-cta-btn-small {
+  display: inline-block;
+  background-color: #153245;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.about-cta-btn-small:hover {
+  background-color:#2a4c63;
+  color: #fff;
+}
+
+/* ===================== */
+/* Sections: Optional other About sections */
+/* ===================== */
+.about-section,
+.about-values,
+.about-whyus,
+.about-highlights,
+.about-closing {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.about-section h2,
+.about-values h2,
+.about-whyus h2,
+.about-highlights h2,
+.about-closing h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+  max-width: 900px;
+  margin: 0 auto 16px;
+}
+
+/* ===================== */
+/* Responsive: Stack Two Column on small screens */
+/* ===================== */
+@media (max-width: 768px) {
+  .about-two-column {
+    flex-direction: column;
+  }
+
+  .about-two-column-image,
+  .about-two-column-text {
+    flex: 1 1 100%;
+  }
+
+  .about-two-column-image img {
+    margin-bottom: 20px;
+  }
+}
+
+/* ===================== */
+/* Our Journey Section */
+/* ===================== */
+.about-journey-section {
+  width: 100%;
+  background-color: #f5f5f5;
+  padding: 20px 18px;
+  text-align: left;
+
+}
+
+.about-journey-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-journey-container h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 1.5rem;
+    color: #111;
+}
+
+.about-journey-container p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #000;
+  margin: 0 auto;
+}
+.about-cards-section {
+  width: 100%;
+  padding: 40px 24px;
+  background-color: #fff;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about-cards-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center; /* This centers all items in their grid cells */
+}
+
+.about-card {
+  background: rgba(255, 255, 255, 0.2); /* semi-transparent */
+  backdrop-filter: blur(12px); /* blur for frosted glass effect */
+  -webkit-backdrop-filter: blur(12px);
+  padding: 40px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 0 15px 15px rgba(0, 0, 0, 0.12);
+}
+.about-card:hover{
+  cursor: pointer;
+}
+
+.about-card-icon {
+  font-size: 2.5rem;
+  color: #153245; 
+  margin-bottom: 15px;
+}
+
+.about-card h3 {
+  font-size: 1.4rem;
+  color: #111;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.about-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+.about-director-section {
+  width: 100%;
+  background-color: #1a1a1a; /* dark grey/blackish */
+  padding: 60px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.about-director-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-director-image {
+  flex: 1 1 45%;
+}
+
+.about-director-image img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.about-director-text {
+  flex: 1 1 50%;
+  background: rgba(255, 255, 255, 0.05); /* subtle glass effect */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px 25px;
+  border-radius: 12px;
+  color: #fff;
+}
+
+.about-director-text h5 {
+  color: #00aaff;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 6px;
+}
+
+.about-director-text h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    margin-bottom: 1.5rem;
+    color: #fff
+}
+
+.about-director-text p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+@media (max-width: 768px) {
+  .about-director-container {
+    flex-direction: column;
+  }
+
+  .about-director-image,
+  .about-director-text {
+    flex: 1 1 100%;
+  }
+
+  .about-director-image img {
+    margin-bottom: 20px;
+  }
+}
+.about-mission-vision-section {
+  width: 100%;
+  background-color: #153245; /* Theme blue */
+  padding: 60px 24px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.about-mv-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Glass-like cards */
+.about-mv-card {
+  background: #F7F0E6; 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 35px 25px;
+  border-radius: 5px;
+  text-align: left;
+  color: #000; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.about-mv-card:hover{
+  cursor: pointer;
+}
+
+.about-mv-card h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    margin-bottom: 1.5rem;
+    color: #333; 
+}
+
+.about-mv-card p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #333; /* light text for readability */
+}
+
+@media (max-width: 768px) {
+  .about-mv-container {
+    grid-template-columns: 1fr; 
+  }
+}
+
+/* Responsive adjustments for About Banner on small screens */
+@media (max-width: 768px) {
+  .about-banner {
+    height: 250px; /* smaller height for tablets/mobiles */
+  }
+
+  .about-banner-overlay {
+    justify-content: flex-end; /* push content slightly towards bottom */
+    padding-bottom: 20px; /* space from bottom */
+  }
+
+  .about-banner-overlay h1 {
+    font-size: 1.6rem; /* smaller heading */
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .about-banner-overlay p {
+    font-size: 0.9rem; /* smaller paragraph */
+    line-height: 1.4;
+    text-align: center;
+    max-width: 90%; /* keep padding from edges */
+  }
+}
+
+@media (max-width: 480px) {
+  .about-banner {
+    height: 200px; /* further reduced height on phones */
+  }
+
+  .about-banner-overlay {
+    padding-bottom: 15px; /* more adjustment for very small screens */
+  }
+
+  .about-banner-overlay h1 {
+    font-size: 1.3rem;
+    line-height: 1.2;
+  }
+
+  .about-banner-overlay p {
+    font-size: 0.8rem;
+    line-height: 1.3;
+    max-width: 90%;
+  }
+}
+.about-journey-list {
+  margin: 15px 0 20px 0;
+  padding-left: 20px; /* proper indentation for bullets */
+  list-style-type: disc;
+  color: #555;
+  line-height: 1.8;
+  text-align: left; /* ensures left alignment */
+}
+
+.about-journey-list li {
+  margin-bottom: 10px;
+  color: #000; 
+}
+.about-whyus-section {
+  width: 100%;
+  padding: 60px 24px;
+  background: #153245; 
+  color: #fff;
+  text-align: center;
+  margin-bottom: 6rem; 
+}
+
+.about-whyus-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #fff; 
+}
+
+.about-whyus-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.whyus-item {
+  display: flex;
+  align-items: center;
+  flex: 1 1 300px;
+  min-width: 280px;
+  background:#fff; 
+  color: #333; 
+  padding: 15px 20px;
+  border-radius: 5px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.whyus-item:hover{
+  cursor:pointer; 
+}
+.whyus-icon {
+  font-size: 2.5rem;
+  margin-right: 15px;
+  color: #153245;  
+  flex-shrink: 0;
+}
+
+.whyus-item p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-whyus-list {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+@media (max-width: 768px) {
+  .about-whyus-section {
+    padding: 30px 16px; /* reduce top/bottom padding */
+    margin-bottom:0;
+  }
+
+  .whyus-item {
+    padding: 2px 15px; /* slightly smaller padding inside cards */
+  }
+
+  .about-whyus-section h2 {
+    margin-bottom: 20px; /* reduce space below heading */
+    font-size: 1.6rem;   /* optional: smaller heading */
+  }
+}
+/* On small screens, make the text appear below the image */
+/* Extra small screens (phones) */
+@media (max-width: 480px) {
+  .about-two-column {
+    margin: 20px 12px; /* reduce horizontal margins */
+    padding: 0 12px;   /* reduce padding */
+  }
+
+  .about-two-column-text {
+    text-align: left; /* better readability on very small screens */
+  }
+
+  .about-two-column-text h2 {
+    font-size: 1.3rem; /* smaller heading */
+    line-height: 1.3;
+  }
+
+  .about-two-column-text p {
+    font-size: 0.9rem; /* smaller paragraphs */
+    line-height: 1.4;
+    word-wrap: break-word; /* force long words to wrap */
+    overflow-wrap: break-word; /* extra safety */
+  }
+
+  .about-two-column-image img {
+    width: 100%; /* ensure image stays inside container */
+    height: auto;
+  }
+}
+

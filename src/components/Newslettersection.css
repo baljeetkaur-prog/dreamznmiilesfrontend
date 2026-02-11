@@ -1,0 +1,163 @@
+/* Background Image Section */
+.newsletter-bg {
+  background-size: cover;
+  background-position: center center;
+  height: 300px;
+  position: relative;
+  z-index: 1;
+}
+
+.newsletter-bg .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  position: absolute;
+  inset: 0;
+}
+
+/* Newsletter Box Styling */
+.newsletter-box {
+  background: #fff;
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: -150px; /* Pulls it up into the background */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  position: relative;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Title */
+.newsletter-box h2 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+/* Form Styling */
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.subscribe-form input[type="email"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem;
+     border: 1px solid transparent;
+  font-size: 20px; 
+  border-radius: 5px;
+      color: rgba(0, 0, 0, 0.7) !important;
+          background: rgba(0, 0, 0, 0.05) !important;
+              border-radius: 5px 0px 0px 5px;
+}
+
+.subscribe-form input[type="submit"] {
+  background: #ffb400;;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.subscribe-form input[type="submit"]:hover {
+  background: #ffb400;
+}
+/* Ensure body and html have no extra padding/margin */
+
+
+/* Reduce top space from the newsletter background section */
+.newsletter-bg {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  height: 250px; /* reduced height if needed */
+}
+
+/* Optional: pull up the newsletter-box a bit more */
+.newsletter-box {
+  margin-top: -150px; /* previously -150px, increase negative value to pull it higher */
+}
+
+/* Optional: Add responsiveness */
+@media (max-width: 768px) {
+  .newsletter-box {
+    margin-top: -120px;
+    padding: 2rem 1rem;
+  }
+
+  .newsletter-box h2 {
+    font-size: 28px;
+  }
+}
+/* Medium devices (tablets, 768px and below) */
+@media (max-width: 768px) {
+  .newsletter-box {
+    margin-top: -120px;
+    padding: 2rem 1.5rem;
+  }
+
+  .newsletter-box h2 {
+    font-size: 28px;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .subscribe-form input[type="email"],
+  .subscribe-form input[type="submit"] {
+    width: 100%;
+    border-radius: 5px;
+  }
+}
+
+/* Small devices (phones, 576px and below) */
+@media (max-width: 576px) {
+  .newsletter-bg {
+    height: 200px;
+  }
+
+  .newsletter-box {
+    margin-top: -100px;
+    padding: 1.5rem 1rem;
+  }
+
+  .newsletter-box h2 {
+    font-size: 24px;
+  }
+
+  .subscribe-form input[type="email"] {
+    font-size: 16px;
+    padding: 0.6rem;
+  }
+
+  .subscribe-form input[type="submit"] {
+    font-size: 16px;
+    padding: 0.6rem;
+  }
+}
+
+/* Extra small devices (very narrow screens, 400px and below) */
+@media (max-width: 400px) {
+  .newsletter-box {
+    margin-top: -80px;
+    padding: 1rem;
+  }
+
+  .newsletter-box h2 {
+    font-size: 20px;
+  }
+
+  .subscribe-form input[type="email"],
+  .subscribe-form input[type="submit"] {
+    font-size: 14px;
+    padding: 0.5rem;
+  }
+}
+
+

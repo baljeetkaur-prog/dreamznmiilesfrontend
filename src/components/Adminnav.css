@@ -1,0 +1,413 @@
+/* ===========================
+   Admin Navbar
+=========================== */
+.anav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  background: linear-gradient(90deg, #4B49AC, #5f7dda);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  font-family: 'Poppins', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.3s ease;
+}
+
+/* ---------- Search ---------- */
+.anav-search-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.anav-search-form {
+  display: flex;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 25px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.anav-search-input {
+  flex: 1;
+  padding: 0.55rem 1rem;
+  border: none;
+  font-size: 0.95rem;
+  outline: none;
+  background: transparent;
+  color: #000;
+}
+
+.anav-search-input::placeholder {
+  color: #999;
+}
+
+.anav-search-btn {
+  padding: 0 1.2rem;
+  border: none;
+  background: #7DA0FA;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+}
+
+.anav-search-btn:hover {
+  background: #637eea;
+}
+
+/* ---------- Right Section ---------- */
+.anav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative; /* important */
+  z-index: 1100; /* higher than the nav links overlay */
+}
+/* Icon & Profile Buttons */
+.anav-icon-btn,
+.anav-profile-btn {
+  position: relative;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.anav-icon-btn:hover,
+.anav-profile-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Badge */
+.anav-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #F3797E;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+/* ---------- Profile ---------- */
+.anav-profile-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.anav-profile-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+
+.anav-profile-role {
+  color: #C8C8FF;
+  font-size: 0.75rem;
+}
+
+/* ---------- Dropdown Menu ---------- */
+.anav-dropdown {
+  position: relative;
+}
+
+.anav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: #5f7dda;
+  padding: 0.5rem 0;
+  min-width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  z-index: 20;
+  list-style: none;
+  animation: fadeIn 0.2s ease;
+}
+
+.anav-dropdown:hover .anav-dropdown-menu {
+  display: block;
+}
+
+.anav-dropdown-menu li {
+  padding: 0.6rem 1rem;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.anav-dropdown-menu li:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.anav-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.25);
+  margin: 0.4rem 0;
+}
+
+.anav-logout {
+  color: #F3797E;
+  font-weight: 500;
+}
+
+.anav-logout:hover {
+  background: rgba(243,121,126,0.2);
+}
+
+/* ---------- Nav Links ---------- */
+.anav-links {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.anav-link-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.25s ease;
+}
+
+.anav-link-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.anav-link-btn.active {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Remove default outline for buttons and inputs */
+button:focus,
+input:focus,
+.anav-link-btn:focus,
+.anav-icon-btn:focus,
+.anav-profile-btn:focus,
+.anav-dropdown-menu li:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+  border: none;
+}
+
+/* Also remove default browser border on active states */
+button:active,
+.anav-link-btn:active,
+.anav-icon-btn:active,
+.anav-profile-btn:active {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+
+/* Optional: smooth transition for focus effect */
+.anav-link-btn,
+.anav-icon-btn,
+.anav-profile-btn,
+input {
+  transition: all 0.25s ease;
+}
+
+/* Hamburger button for small screens */
+.anav-hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-right: 1rem;
+  z-index: 1101; /* ensure it's above nav links */
+  position: relative;
+}
+
+/* ---------- Responsive adjustments ---------- */
+@media screen and (max-width: 1024px) {
+  .anav-container {
+    padding: 0.75rem 1rem; /* reduce padding for small screens */
+  }
+
+  .anav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    flex-direction: column;
+    background: #4b49ac;
+    width: 220px;
+    height: 100%;
+    padding-top: 4rem;
+    gap: 1rem;
+    transition: left 0.3s ease;
+    z-index: 1000; /* lower than right section */
+  }
+
+
+  .anav-links.open {
+    left: 0;
+  }
+
+   .anav-right {
+    gap: 0.5rem;
+    transform: translateX(0);
+    position: relative;
+    z-index: 1100; /* must be above nav links */
+  }
+
+
+  .anav-hamburger {
+    display: block;
+    z-index: 1002; /* on top of links */
+    position: relative;
+  }
+
+  .anav-profile-info {
+    display: none;
+  }
+
+  .anav-profile-img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .anav-badge {
+    top: -2px;
+    right: -2px;
+    font-size: 0.65rem;
+    padding: 2px 5px;
+  }
+    .anav-hamburger {
+    display: block;
+    z-index: 1101;
+  }
+}
+
+/* Optional: reduce size further for very small screens */
+@media screen and (max-width: 480px) {
+  .anav-links {
+    width: 180px;
+  }
+
+  .anav-link-btn {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .anav-container {
+    flex-wrap: wrap; /* allow items to wrap */
+    justify-content: center; /* center all content */
+    position: relative;
+  }
+
+  .anav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    flex-direction: column;
+    background: #4b49ac;
+    width: 220px;
+    height: 100%;
+    padding-top: 4rem;
+    gap: 1rem;
+    transition: left 0.3s ease;
+    z-index: 1000; /* below right section */
+  }
+
+  .anav-links.open {
+    left: 0;
+  }
+
+  .anav-right {
+    order: 1; /* show below or above if needed */
+    margin: 0 auto; /* center horizontally */
+    gap: 0.5rem;
+    z-index: 1100;
+  }
+
+  .anav-profile-info {
+    display: none;
+  }
+
+  .anav-profile-img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .anav-badge {
+    top: -2px;
+    right: -2px;
+    font-size: 0.65rem;
+    padding: 2px 5px;
+  }
+
+  .anav-hamburger {
+    display: block;
+    position: absolute;
+    top: 0.75rem;
+    left: 1rem;
+    z-index: 1101;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .anav-links.open .anav-link-btn {
+    width: 100%;          /* make each link full width */
+    text-align: left;      /* align text to left */
+    padding-left: 1.5rem;  /* optional: padding inside */
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .anav-container {
+    position: relative; /* container becomes reference for absolute */
+    padding-top: 3rem;  /* make room for the absolute section */
+  }
+
+  .anav-right {
+    position: absolute;
+    top: 0.55rem;  /* same as padding-top */
+    right: 1rem;
+    gap: 0.5rem;
+    z-index: 1102;
+  }
+}
+/* Hide hamburger on desktop */
+
+
+
+
+

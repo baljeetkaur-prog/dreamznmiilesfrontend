@@ -1,0 +1,836 @@
+/* ===================== */
+/* Banner */
+/* ===================== */
+
+.destinations-banner {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0077b6, #00e0ff);
+  /* subtle gradient background for depth */
+}
+
+.destinations-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: bannerZoom 18s ease-in-out infinite;
+  filter: brightness(1) saturate(1.15);
+  transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+@keyframes bannerZoom {
+  0%   { transform: scale(1.05); }
+  50%  { transform: scale(1.08); }
+  100% { transform: scale(1.05); }
+}
+
+/* Hover still makes it slightly brighter and zoomed */
+.destinations-banner:hover .destinations-banner-img {
+  transform: scale(1.10);
+  filter: brightness(1.05) saturate(1.2);
+}
+
+.destinations-banner-overlay {
+  position: absolute;
+  inset: 0;
+   background: linear-gradient(180deg, rgba(0,0,0,0.65), rgba(0,0,0,0.2));
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 0 20px;
+  user-select: none;
+  animation: overlayFade 1.8s ease forwards;
+}
+
+@keyframes overlayFade {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.destinations-banner-overlay h1 {
+  font-family: 'Merriweather', serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+  font-style: italic;            /* adds elegance */
+  letter-spacing: 1.6px;         /* more spacing for premium feel */
+  line-height: 1.4;              /* more breathing room */
+  color: #f9f9f9;                /* softer white */
+  text-transform: capitalize;
+  /* richer layered shadows for depth */
+  text-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.55),
+    0 0 10px rgba(255, 255, 255, 0.15);
+}
+
+.destinations-banner-overlay p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;            /* slightly bigger for readability */
+  opacity: 0.93;
+  max-width: 600px;
+  margin-top: 12px;
+  font-weight: 400;
+  letter-spacing: 0.06em;        /* more letter spacing */
+  line-height: 1.6;              /* more vertical spacing */
+  color: #f2f2f2;                /* softer white */
+
+  animation-delay: 0.5s;
+  text-shadow: 
+    0 1.5px 5px rgba(0, 0, 0, 0.45),
+    0 0 6px rgba(255, 255, 255, 0.1);
+  text-transform: none;
+}
+
+/* ===================== */
+/* Section */
+/* ===================== */
+
+
+/* ===================== */
+/* Premium Filter Bar - Overlay */
+/* ===================== */
+/* Filter Bar Container */
+
+
+
+/* ===================== */
+/* Heading */
+/* ===================== */
+
+/* ===================== */
+/* Cards Grid */
+/* ===================== */
+.destinations-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+}
+.destinations-card-wrapper {
+  flex: 1 1 calc(25% - 22px);
+  min-width: 260px;
+  max-width: 320px;
+  background: #fff;
+  border-radius: 18px;
+  border: 1.5px solid #e0e6ea;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  user-select: none;
+}
+
+.destinations-card-wrapper:hover {
+  border-color: #00caff;
+  transform: translateY(-6px) scale(1.02);
+}
+
+/* ===================== */
+/* Popup */
+/* ===================== */
+
+/* Glassy floating filter bar inside banner */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 16px 28px;
+  border-radius: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 28px;
+  user-select: none;
+  border: 1.2px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-effect input,
+.glass-effect select {
+  padding: 12px 18px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.95);
+  color: #222;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: box-shadow 0.3s ease;
+}
+
+
+/* Reuse destinations-btn but smaller */
+.glass-effect .destinations-btn {
+  background: #008ec6;
+  padding: 12px 26px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+  user-select: none;
+}
+.glass-effect .destinations-btn:hover {
+  background: #006a94;
+  transform: translateY(-2px) scale(1.03);
+}
+.viator-style-filter-bar {
+  display: flex;
+  flex-wrap: nowrap;         /* prevent wrapping */
+  gap: 16px;
+  padding: 12px 24px;
+  border: 1px solid #ddd;
+  background: #fff;
+  max-width: 100%;
+  user-select: none;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+  align-items: center;
+  justify-content: flex-start;  /* left align so items flow from left */
+  overflow-x: auto;              /* horizontal scroll if needed */
+  font-family: 'Arial', sans-serif;
+  scrollbar-width: thin;         /* Firefox thin scrollbar */
+}
+.viator-style-filter-bar::-webkit-scrollbar {
+  height: 6px;
+}
+.viator-style-filter-bar::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 119, 182, 0.5);
+}
+
+
+.viator-style-filter-bar .filter-input,
+.viator-style-filter-bar .filter-select {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #333;
+ min-width: 120px;
+  flex-shrink: 0;
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.viator-style-filter-bar .filter-input:focus,
+.viator-style-filter-bar .filter-select:focus {
+  outline: none;
+  border-color: #0077b6;
+  box-shadow: 0 0 4px #0077b6;
+}
+
+.viator-style-filter-bar .destinations-btn {
+  padding: 10px 28px;
+  background-color: #0077b6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.viator-style-filter-bar .destinations-btn:hover {
+  background-color: #005f8a;
+}
+
+@media (max-width: 768px) {
+  .viator-style-filter-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select,
+  .viator-style-filter-bar .destinations-btn {
+    width: 100%;
+    min-width: auto;
+  }
+}
+.viator-style-filter-bar input[type="date"].filter-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 30px; /* space for calendar icon */
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.viator-style-filter-bar input[type="date"].filter-select:focus {
+  outline: none;
+  border-color: #0077b6;
+  box-shadow: 0 0 4px #0077b6;
+}
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  user-select: none;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 40px;
+}
+
+.pagination-btn {
+  padding: 10px 18px;
+  border-radius: 30px; /* pill shape */
+  border: 2px solid #0077b6; /* blue border */
+  background: white;
+  color: #111; /* black text */
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 40px;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.15s ease;
+  user-select: none;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: #0077b6; /* blue background on hover */
+  color: white;
+  transform: translateY(-2px);
+}
+
+.pagination-btn:disabled {
+  background: white;
+  color: #111;
+  border-color: #ccc;
+  cursor: default;
+  transform: none;
+}
+
+.pagination-btn.active {
+  background-color: #005f8a; /* darker blue */
+  border-color: #005f8a;
+  cursor: default;
+  transform: translateY(-2px);
+  color: white;
+  font-weight: 700;
+  pointer-events: none;
+}
+/* Breadcrumb */
+.breadcrumb-container {
+  max-width: 1200px;
+  margin: 12px auto;
+  padding: 0 16px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  color: #666;
+}
+.breadcrumb-list {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  font-weight: 500;
+}
+.breadcrumb-list li a {
+  color:  #153245;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500; 
+}
+.breadcrumb-list li a:hover {
+  text-decoration: underline;
+}
+.breadcrumb-list li span {
+  margin: 0 6px;
+  color: #999;
+}
+.breadcrumb-list li[aria-current="page"] {
+  color: #222;
+  font-weight: 700;
+}
+
+
+/* Section container */
+.destinations-section {
+  padding: 0px 0 60px;
+  margin-bottom: 50px;
+  position: relative; 
+  overflow: visible; 
+  background-color: #fff;
+}
+.destinations-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Heading */
+.destinations-heading {
+  text-align: left;
+  margin-bottom: 20px;
+   text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.destinations-heading h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin: 0;
+  color: #111;
+}
+.destinations-heading p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.3;
+  margin-left: auto; 
+  margin-right: auto; 
+  margin-top: 6px;
+  margin-bottom: 0;
+  max-width: 600px;
+}
+
+/* Filter bar - viator style */
+.viator-style-filter-bar {
+  display: flex;
+  flex-wrap: wrap;          /* allow wrapping to next line */
+  gap: 12px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: rgba(255 255 255 / 0.95);
+  border: 1.8px solid rgba(255 255 255 / 0.6);
+  max-width: 100%;
+  user-select: none;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.95rem;
+  color: #34495e;
+  border-color: transparent;
+}
+
+.input-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1; /* allow wrapper to grow and fill available space */
+  min-width: 130px; /* optional, for small screens */
+}
+.input-icon-wrapper .input-icon {
+  position: absolute;
+  left: 12px;
+  color: black;   /* changed to black */
+  font-size: 1.1rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viator-style-filter-bar .filter-input,
+.viator-style-filter-bar .filter-select {
+  width: 100%; /* fill the wrapper */
+  padding: 8px 14px 8px 36px; /* keep icon spacing */
+  border: 1.5px solid #d1d9e6;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #34495e;
+  cursor: pointer;
+  background: #fff;
+  box-shadow: none;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.viator-style-filter-bar .filter-input:focus,
+.viator-style-filter-bar .filter-select:focus {
+  outline: none;
+  border-color: #0077b6;  /* keep border color on focus for clarity */
+  box-shadow: none;       /* remove focus shadow */
+  background: #fff;
+}
+
+.viator-style-filter-bar .destinations-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 20px;
+  background: linear-gradient(135deg, #0077b6, #005f8a);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: none;    /* no shadow */
+  transition: background 0.3s ease, transform 0.15s ease;
+}
+
+.viator-style-filter-bar .destinations-btn:hover {
+  background: linear-gradient(135deg, #005f8a, #004e70);
+  box-shadow: none;    /* no hover shadow */
+  transform: none;     /* no scale/translate on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .viator-style-filter-bar {
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 20px;
+    border-radius: 16px;
+  }
+  .input-icon-wrapper {
+    min-width: auto;
+  }
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select,
+  .viator-style-filter-bar .destinations-btn {
+    width: 100%;
+  }
+}
+/* ===================== */
+/* Responsive Destinations Banner */
+/* ===================== */
+@media (max-width: 1024px) {
+  .destinations-banner {
+    height: 300px; /* slightly smaller for tablets */
+  }
+
+  .destinations-banner-overlay {
+    justify-content: flex-end; /* move content a little lower */
+    padding-bottom: 25px;      /* space from bottom to avoid navbar */
+  }
+
+  .destinations-banner-overlay h1 {
+    font-size: 2rem;           /* smaller heading */
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .destinations-banner-overlay p {
+    font-size: 0.95rem;        /* smaller paragraph */
+    line-height: 1.5;
+    max-width: 90%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .destinations-banner {
+    height: 250px; /* mobile */
+  }
+
+  .destinations-banner-overlay {
+    padding-bottom: 20px;
+  }
+
+  .destinations-banner-overlay h1 {
+    font-size: 1.6rem;
+  }
+
+  .destinations-banner-overlay p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+
+  /* Adjust filter bar */
+  .viator-style-filter-bar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select,
+  .viator-style-filter-bar .destinations-btn {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .input-icon-wrapper {
+    flex: 1 1 100%;
+  }
+
+  .input-icon-wrapper .input-icon {
+    left: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .destinations-banner {
+    height: 200px; /* small mobile */
+  }
+
+  .destinations-banner-overlay {
+    padding-bottom: 15px;
+  }
+
+  .destinations-banner-overlay h1 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+
+  .destinations-banner-overlay p {
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+
+  /* Cards grid */
+  .destinations-grid {
+    gap: 12px;
+  }
+
+  .destinations-card-wrapper {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  /* Filter bar spacing */
+  .viator-style-filter-bar {
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select,
+  .viator-style-filter-bar .destinations-btn {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+}
+/* ===================== */
+/* Full-width Filters on Small Screens */
+/* ===================== */
+@media (max-width: 768px) {
+  .viator-style-filter-bar {
+    flex-direction: column;   /* stack elements vertically */
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 16px;
+  }
+
+  .viator-style-filter-bar .input-icon-wrapper,
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select,
+  .viator-style-filter-bar .destinations-btn {
+    width: 100% !important;   /* make full width */
+    flex: 1 1 100%;
+    min-width: auto;          /* remove minimum width */
+  }
+
+  /* Adjust icon position inside inputs */
+  .input-icon-wrapper .input-icon {
+    left: 10px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .viator-style-filter-bar {
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select,
+  .viator-style-filter-bar .destinations-btn {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    width: 100% !important;  /* ensure full width */
+    flex: 1 1 100%;
+  }
+}
+@media (max-width: 480px) {
+  /* Ensure inputs have enough left padding for icon */
+  .viator-style-filter-bar .filter-input,
+  .viator-style-filter-bar .filter-select {
+    padding-left: 36px !important; /* same as desktop */
+  }
+
+  /* Optionally shrink icon size for tiny screens */
+  .input-icon-wrapper .input-icon {
+    font-size: 1rem;
+    left: 10px;
+  }
+}
+@media (max-width: 480px) {
+  .destinations-banner {
+    height: 240px; /* give extra breathing room */
+  }
+
+  .destinations-banner-overlay {
+    padding: 0 12px 18px;  /* more side padding */
+    justify-content: flex-end; /* push text down */
+  }
+
+  .destinations-banner-overlay h1 {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    margin-bottom: 6px;
+  }
+
+  .destinations-banner-overlay p {
+    font-size: 0.72rem;
+    line-height: 1.3;
+    max-width: 95%; /* prevent overflow */
+  }
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; /* adjust as needed */
+}
+
+.loader {
+  border: 4px solid #f3f3f3; /* light grey background */
+  border-top: 4px solid #153245 !important; /* your blue color */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* spacing between input and button */
+}
+
+.filter-search-btn {
+  background-color: #0077b6;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.filter-search-btn:hover {
+  background-color: #005f86;
+}
+.viator-style-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px 20px;
+  background: #153245; 
+  max-width: 100%;
+  align-items: center;
+  justify-content: flex-start; /* keep inputs to the left */
+}
+
+.viator-style-filter-bar .destinations-btn {
+  margin-left: auto; /* push button to the end */
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 768px) {
+  .viator-style-filter-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .viator-style-filter-bar .destinations-btn {
+    margin-left: 0; /* reset on mobile */
+    width: 100%;
+  }
+}
+.filter-btn {
+  background-color: #F7F0E6;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 600; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.viator-style-filter-bar .filter-input,
+.viator-style-filter-bar .filter-select,
+.viator-style-filter-bar .destinations-btn,
+.viator-style-filter-bar .filter-btn {
+  border-radius: 0 !important; /* remove rounded corners */
+}
+/* Make search button full-width on small screens */
+@media (max-width: 768px) {
+  .search-wrapper {
+    flex-direction: column;  /* stack input + button vertically */
+    gap: 10px;               /* spacing between input and button */
+    width: 100%;
+  }
+
+  .search-wrapper input[type="text"],
+  .search-wrapper .filter-search-btn {
+    width: 100%;             /* full width */
+    flex: 1 1 100%;
+  }
+}
+/* Make Search/Clear button full width on small screens */
+@media (max-width: 768px) {
+  .viator-style-filter-bar .filter-btn {
+    width: 100%;
+    flex: 1 1 100%;
+    margin-left: 0; /* reset any left margin */
+  }
+}
+
+/* Destinations Heading */
+.destinations-heading {
+  text-align: center; /* center text and icon */
+}
+
+.destinations-heading h2 {
+  display: inline-flex;       /* align icon + text inline */
+  align-items: center;        /* vertical center */
+  justify-content: center;    /* horizontal center */
+  gap: 10px;                  /* spacing between icon and text */
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+}
+
+@media (max-width: 480px) {
+  .destinations-heading h2 {
+    font-size: 1.4rem;        /* smaller font on tiny screens */
+    gap: 6px;                 /* smaller gap between icon & text */
+  }
+  .destinations-heading h2 svg {
+    width: 22px;
+    height: 22px;              /* shrink icon on small screens */
+  }
+}
+.skeleton-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton-thumbnail {
+  width: 100%;
+  height: 150px;
+  background: #e2e2e2;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.skeleton-text {
+  height: 14px;
+  background: #e2e2e2;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.skeleton-title { width: 70%; }
+.skeleton-days { width: 50%; }
+.skeleton-price { width: 40%; }
+
+@keyframes pulse {
+  0% { background-color: #e2e2e2; }
+  50% { background-color: #f0f0f0; }
+  100% { background-color: #e2e2e2; }
+}
+.skeleton-card {
+  margin-bottom: 24px; /* add vertical spacing */
+}
+
+
+

@@ -1,0 +1,470 @@
+/* Package List */
+.aupdate-package-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.aupdate-package-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.aupdate-package-card:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.aupdate-package-thumbnail {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.aupdate-package-info {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.aupdate-package-info h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.aupdate-package-info p {
+  font-size: 13px;
+  color: #555;
+  margin: 3px 0;
+}
+
+/* Card Buttons */
+/* Card Buttons */
+.aupdate-card-buttons {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+/* Slim & Sleek Buttons */
+.aupdate-btn-update-package,
+.aupdate-btn-readmore {
+  padding: 5px 10px;         /* smaller padding for compact look */
+  border-radius: 4px;        /* slightly smaller radius */
+  font-weight: 500;
+  font-size: 12px;           /* smaller font */
+  text-align: center;
+  transition: 0.2s;
+}
+
+/* Update button */
+.aupdate-btn-update-package {
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+}
+
+.aupdate-btn-update-package:hover {
+  background: #0056b3;
+  color: #fff; 
+}
+
+/* Read More button */
+.aupdate-btn-readmore {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.aupdate-btn-readmore:hover {
+  background: #1e7e34;
+}
+
+
+/* Modal */
+/* ---------------- Overlay ---------------- */
+.aupdate-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 15px;
+}
+
+/* ---------------- Modal ---------------- */
+.aupdate-modal {
+  background-color: #fff;
+  border-radius: 12px;
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  color: #000;
+  max-height: 85vh; /* compact height */
+  overflow-y: auto; /* scroll if content exceeds height */
+   position: relative;
+}
+
+/* ---------------- Close Button ---------------- */
+.aupdate-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #000;
+  transition: color 0.2s ease;
+}
+/* ---------------- Thumbnail ---------------- */
+.aupdate-thumbnail {
+  width: 100%;           /* full width of modal */
+  max-height: 300px;     /* optional: increase max height if needed */
+  object-fit: cover;     /* maintain aspect ratio and crop if needed */
+  border-radius: 12px 12px 0 0; /* optional: rounded top corners only */
+  display: block;
+  margin: 0 0 20px 0;    /* no auto centering needed */
+}
+
+/* ---------------- Content Container ---------------- */
+.aupdate-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* left and right columns */
+  gap: 25px;
+  width: 100%;
+  color: #000;
+  padding: 0 10px 20px 10px;
+  justify-items: start;
+}
+
+/* ---------------- Columns ---------------- */
+.aupdate-left, .aupdate-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------------- Section Wrapper ---------------- */
+.aupdate-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ---------------- Headings ---------------- */
+.aupdate-title {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  color: #000;
+  font-weight: 700;
+}
+
+.aupdate-section h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ---------------- Paragraphs ---------------- */
+.aupdate-left p, .aupdate-right p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #000;
+}
+
+/* ---------------- Lists ---------------- */
+.aupdate-section ul {
+  margin: 4px 0 10px 18px;
+  padding: 0;
+  list-style-type: disc;
+  font-size: 14px;
+  color: #000;
+}
+
+/* ---------------- Activity & Additional Images ---------------- */
+.aupdate-activity-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.aupdate-activity-images img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ---------------- Individual Activity ---------------- */
+.aupdate-activity {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* ---------------- Responsive Adjustments ---------------- */
+@media (max-width: 992px) {
+  .aupdate-content {
+    grid-template-columns: 1fr; /* stack columns */
+    gap: 15px;
+    padding: 0 5px;
+  }
+
+  .aupdate-thumbnail {
+    max-height: 200px;
+    margin-bottom: 15px;
+  }
+}
+.aupdate-close {
+  position: absolute; /* ensures it floats on top */
+  top: 15px;          /* distance from top of modal */
+  right: 15px;        /* distance from right of modal */
+  background: none;
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;        /* black so it’s visible */
+  z-index: 10;        /* make sure it’s above modal content */
+  line-height: 1;
+  padding: 0;
+}
+.aupdate-btn-delete-package {
+  padding: 5px 10px;        /* same as update/read more */
+  border-radius: 4px;
+  font-weight: 500;         /* match other buttons */
+  font-size: 12px;
+  text-align: center;
+  transition: 0.2s;
+  background-color: #e53935;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.aupdate-btn-delete-package:hover {
+  background-color: #c62828;
+}
+/* ---------------- Responsive Adjustments ---------------- */
+
+/* Small devices (mobile phones) */
+@media (max-width: 576px) {
+  .aupdate-package-list {
+    justify-content: center; /* center cards */
+    gap: 12px;
+  }
+
+  .aupdate-package-card {
+    width: 100%; /* full width for small screens */
+  }
+
+  .aupdate-card-buttons {
+    flex-direction: column; /* stack buttons */
+    gap: 5px;
+  }
+
+  .aupdate-content {
+    grid-template-columns: 1fr; /* stack left & right columns */
+    gap: 10px;
+    padding: 0 5px 15px 5px;
+  }
+
+  .aupdate-thumbnail {
+    max-height: 150px;
+    margin-bottom: 10px;
+  }
+
+  .aupdate-section h4,
+  .aupdate-left p,
+  .aupdate-right p,
+  .aupdate-section ul {
+    font-size: 13px; /* slightly smaller text */
+  }
+
+  .aupdate-title {
+    font-size: 20px;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (max-width: 768px) {
+  .aupdate-package-card {
+    width: calc(50% - 12px); /* two cards per row */
+  }
+
+  .aupdate-content {
+    gap: 15px;
+    padding: 0 8px 20px 8px;
+  }
+
+  .aupdate-thumbnail {
+    max-height: 180px;
+    margin-bottom: 15px;
+  }
+}
+
+/* Large devices (desktops) */
+@media (max-width: 992px) {
+  .aupdate-package-card {
+    width: calc(33.333% - 12px); /* three cards per row */
+  }
+
+  .aupdate-thumbnail {
+    max-height: 200px;
+    margin-bottom: 15px;
+  }
+
+  .aupdate-content {
+    grid-template-columns: 1fr; /* stack columns */
+    gap: 15px;
+    padding: 0 5px 20px 5px;
+  }
+}
+
+/* Extra-large devices (large desktops) */
+@media (min-width: 1200px) {
+  .aupdate-package-card {
+    width: 280px; /* maintain fixed width on large screens */
+  }
+
+  .aupdate-content {
+    grid-template-columns: 1fr 1fr; /* two columns side by side */
+    gap: 25px;
+    padding: 0 15px 20px 15px;
+  }
+}
+/* ---------------- Responsive Adjustments ---------------- */
+
+/* Small devices (mobile phones) */
+@media (max-width: 576px) {
+  .aupdate-package-list {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .aupdate-package-card {
+    width: 100%;
+  }
+
+  .aupdate-card-buttons {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .aupdate-package-info h3 {
+    font-size: 16px; /* smaller than before */
+  }
+
+  .aupdate-package-info p {
+    font-size: 12px;
+  }
+
+  .aupdate-btn-update-package,
+  .aupdate-btn-readmore,
+  .aupdate-btn-delete-package {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .aupdate-content {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 0 5px 10px 5px;
+  }
+
+  .aupdate-thumbnail {
+    max-height: 140px;
+    margin-bottom: 10px;
+  }
+
+  .aupdate-section h4,
+  .aupdate-left p,
+  .aupdate-right p,
+  .aupdate-section ul {
+    font-size: 12px; /* smaller text */
+  }
+
+  .aupdate-title {
+    font-size: 18px;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (max-width: 768px) {
+  .aupdate-package-card {
+    width: calc(50% - 10px);
+  }
+
+  .aupdate-package-info h3 {
+    font-size: 17px;
+  }
+
+  .aupdate-package-info p {
+    font-size: 13px;
+  }
+
+  .aupdate-btn-update-package,
+  .aupdate-btn-readmore,
+  .aupdate-btn-delete-package {
+    font-size: 11.5px;
+    padding: 4px 8px;
+  }
+
+  .aupdate-content {
+    gap: 12px;
+    padding: 0 8px 15px 8px;
+  }
+
+  .aupdate-thumbnail {
+    max-height: 160px;
+    margin-bottom: 12px;
+  }
+
+  .aupdate-section h4,
+  .aupdate-left p,
+  .aupdate-right p,
+  .aupdate-section ul {
+    font-size: 12.5px;
+  }
+
+  .aupdate-title {
+    font-size: 19px;
+  }
+}
+
+/* Large devices (desktops) remain mostly the same */
+@media (min-width: 769px) and (max-width: 992px) {
+  .aupdate-package-card {
+    width: calc(33.333% - 12px);
+  }
+
+  .aupdate-thumbnail {
+    max-height: 200px;
+  }
+}
+
+
+
+
+
+

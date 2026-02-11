@@ -1,0 +1,76 @@
+.homedestinations-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dest-card {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  height: 420px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.dest-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.dest-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0,0,0,0.1));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  color: #fff;
+  padding: 25px 18px;
+  text-align: center;
+}
+
+.dest-icon {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+.dest-overlay h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+  color: #ffd369;
+}
+
+.dest-overlay p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #f1f1f1;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  max-width: 85%;
+  opacity: 0.85;
+}

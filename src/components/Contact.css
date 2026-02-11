@@ -1,0 +1,408 @@
+.contact-section {
+  padding: 60px 20px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  margin: 8rem 0; 
+  margin-bottom: 5rem; 
+}
+
+.contact-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left Image */
+.contact-left {
+  flex: 1 1 500px;
+}
+
+.contact-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right Form */
+.contact-right {
+  flex: 1 1 500px;
+}
+
+.contact-right h2 {
+     font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin: 0;
+    color: #111;
+}
+
+.contact-right p {
+font-size: 0.9rem;
+    color: #555;
+    line-height: 1.3;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 6px;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+/* Form Styles */
+.contact-form {
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contactinput-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.contactinput-group input,
+.contactinput-group textarea {
+  width: 100%;
+  padding: 12px 12px 12px 12px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.contactinput-group input:focus,
+.contactinput-group textarea:focus {
+  outline: none;
+  border-color: #153245;
+}
+
+.contactinput-group textarea {
+  resize: none;
+  height: 120px;
+  padding-top: 12px;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.textarea-group .textarea-icon {
+  top: 12px;
+
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #0077B6;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #005f8c;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .contact-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+.recaptcha-wrapper {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: left;
+  
+}
+/* Extra Small Screens (phones) */
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 30px 10px;
+    margin: 4rem 0;
+  }
+
+  .contact-form {
+    padding: 15px;
+  }
+
+  .contact-right h2 {
+    font-size: 1.3rem;
+  }
+
+  .contact-right p {
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+  }
+
+  .contactinput-group input,
+  .contactinput-group textarea {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+
+  .submit-btn {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+/* Divider & Info */
+.contact-divider {
+  margin: 25px 0 15px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #444;
+  position: relative;
+}
+
+.contact-divider::before,
+.contact-divider::after {
+  content: "";
+  display: inline-block;
+  width: 35%;
+  height: 1px;
+  background: #ccc;
+  vertical-align: middle;
+  margin: 0 10px;
+}
+
+.contact-info {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.contact-info p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.contact-info-icon {
+  margin-right: 8px;
+  color: #153245F2;
+  font-size: 1.1rem;
+}
+
+/* ✅ Responsive Styling for Divider & Info */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .contact-divider {
+    font-size: 0.95rem;
+  }
+
+  .contact-divider::before,
+  .contact-divider::after {
+    width: 15%;
+  }
+
+  .contact-info p {
+    font-size: 0.9rem;
+  }
+
+  .contact-info-icon {
+    font-size: 1rem;
+    margin-right: 6px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .contact-divider {
+    font-size: 0.85rem;
+  }
+
+  .contact-divider::before,
+  .contact-divider::after {
+    width: 14%;
+    margin: 0 6px;
+  }
+
+  .contact-info {
+    margin-top: 8px;
+  }
+
+  .contact-info p {
+    font-size: 0.8rem;
+    margin: 4px 0;
+    flex-wrap: wrap; /* prevent overflow */
+    text-align: center;
+  }
+
+  .contact-info-icon {
+    font-size: 0.9rem;
+    margin-right: 5px;
+  }
+}
+/* === Right-Aligned Icon for Contact Textarea === */
+.textarea-group {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+.textarea-right-icon {
+  position: absolute;
+  top: 16px;
+  right: 14px;
+  color: #153245;
+  font-size: 18px;
+  opacity: 0.8;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Add right padding so text doesn't overlap icon */
+.textarea-group textarea {
+  width: 100%;
+  padding: 12px 44px 12px 12px; /* right padding for icon */
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  border-radius: none; 
+  box-sizing: border-box;
+}
+/* Responsive fine-tuning */
+@media (max-width: 600px) {
+  .textarea-right-icon {
+    top: 12px;
+    right: 10px;
+    font-size: 16px;
+  }
+
+  .textarea-group textarea {
+    padding-right: 38px;
+    font-size: 0.9rem;
+  }
+}
+.contact-direct-premium {
+  text-align: center;
+  margin-top: 3rem;
+  color: #153245;
+}
+
+.contact-direct-premium h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #153245;
+  position: relative;
+}
+
+.contact-flow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.contact-flow-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.flow-icon {
+  color: #153245;
+  font-size: 1.3rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-flow-item:hover .flow-icon {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.divider-line {
+  width: 1px;
+  height: 18px;
+  background-color: rgba(21, 50, 69, 0.2);
+}
+
+@media (max-width: 768px) {
+  .contact-flow {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .divider-line {
+    display: none;
+  }
+}
+/* ✅ Compact mobile layout */
+@media (max-width: 768px) {
+  .contact-container {
+    gap: 10px; /* reduce space between image and form */
+    align-items: center;
+  }
+
+  .contact-left {
+    margin-bottom: 0;
+  }
+
+  .contact-right {
+    margin-top: 0;
+  }
+
+  .contact-left img {
+    margin-bottom: 0;
+  }
+}
+
+/* ✅ Extra small screens (phones) */
+@media (max-width: 480px) {
+  .contact-section {
+    margin: 3rem 0; /* tighter */
+    padding: 20px 10px;
+  }
+
+  .contact-container {
+    gap: 8px; /* minimal space */
+  }
+
+  .contact-left {
+    flex: 1 1 100%;
+  }
+
+  .contact-right {
+    flex: 1 1 100%;
+    margin-top: 0;
+  }
+}
+/* Remove border-radius on small screens for contact form */
+@media (max-width: 768px) {
+  .contactinput-group input,
+  .contactinput-group textarea,
+  .contactinput-group select {
+    border-radius: 0 !important;
+  }
+}
+@media (max-width: 768px) {
+  .contactinput-group textarea {
+    box-shadow: none;
+  }
+}
+.contactinput-group input,
+  .contactinput-group textarea,
+  .contactinput-group select {
+    border-radius: 0 !important;
+  }
+
+
+
+
+
+

@@ -1,0 +1,161 @@
+/* Sidebar Container */
+.asidbar-container {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #fff;
+  color: #6c7383;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+
+
+
+/* Header Box */
+.asidbar-header {
+  background: linear-gradient(135deg, #4B49AC, #6C63FF); /* smooth gradient */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;                  /* more breathing space */
+  border-radius: 14px;            /* smoother rounded corners */
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* deeper shadow */
+  position: relative;
+  overflow: hidden;
+}
+.asidbar-header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.2), transparent 70%);
+  transform: skewX(-25deg);
+  pointer-events: none;
+}
+
+
+
+.asidbar-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.asidbar-subtitle {
+  font-size: 0.85rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Nav Links */
+.asidbar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; /* bigger gap between menu items */
+}
+
+.asidbar-link,
+.asidbar-menu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #6c7383;
+  text-decoration: none;
+  padding: 0.75rem 0.75rem; /* taller links */
+  font-size: 0.95rem;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Align icon and text */
+.asidbar-icon {
+  margin-right: 14px;
+  font-size: 1rem;
+}
+
+/* Hover effect */
+.asidbar-link:hover,
+.asidbar-menu:hover {
+  color: #4B49AC;
+  background-color: rgba(76,73,172,0.08);
+}
+
+/* Arrow */
+.asidbar-menu-arrow {
+  color: #6c7383;
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+
+/* Submenu */
+.asidbar-submenu {
+  padding-left: 1.5rem;
+  margin-top: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* more vertical spacing in submenu */
+}
+
+.asidbar-sublink {
+  font-size: 0.9rem;
+  padding: 0.45rem 0.6rem; /* taller submenu links */
+  color: #6c7383;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.asidbar-sublink:hover {
+  color: #4B49AC;
+  background-color: rgba(76,73,172,0.08);
+}
+
+/* Scrollbar styling */
+.asidbar-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.asidbar-container::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+.asidbar-container::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+.asidbar-logo {
+  max-width: 110px;
+  max-height: 50px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.4s ease, filter 0.3s ease;
+  z-index: 1; /* keep above shine */
+   filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.7));
+   transform: scale(1.08);
+}
+.asidbar-link:focus,
+.asidbar-menu:focus,
+.asidbar-sublink:focus {
+  outline: none;
+  box-shadow: none;
+}
+@media screen and (max-width: 1024px) {
+  .asidbar-container {
+    display: none; /* hide sidebar on small screens */
+  }
+}

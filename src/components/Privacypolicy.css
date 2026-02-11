@@ -1,0 +1,88 @@
+.privacy-policy-container {
+  max-width: 820px; /* slightly narrower for focus */
+  margin: 8rem auto;
+  padding: 0 18px;
+  color: #2c2c2c; /* softer black for readability */
+  line-height: 1.65;
+}
+
+/* Main Heading */
+.privacy-policy-container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #111;
+  text-align: left;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+/* Section Headings */
+.privacy-policy-container h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 0.8rem;
+  color: #1a1a1a;
+  letter-spacing: 0.15px;
+}
+
+/* Paragraphs */
+.privacy-policy-container p {
+  font-size: 0.96rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* Lists */
+.privacy-policy-container ul {
+  margin-left: 18px;
+  margin-bottom: 1.2rem;
+  padding-left: 0;
+  list-style: disc;
+}
+
+.privacy-policy-container li {
+  margin-bottom: 6px;
+  font-size: 0.94rem;
+  color: #555;
+  line-height: 1.55;
+}
+
+/* Links */
+.privacy-policy-container a {
+  color: #006699;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.privacy-policy-container a:hover {
+  color: #004466;
+  border-color: #004466;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .privacy-policy-container {
+    margin: 8rem auto;
+    margin-bottom: 5rem; 
+    padding: 0 14px;
+  }
+
+  .privacy-policy-container h1 {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .privacy-policy-container h2 {
+    font-size: 1.05rem;
+  }
+
+  .privacy-policy-container p,
+  .privacy-policy-container li {
+    font-size: 0.92rem;
+  }
+}

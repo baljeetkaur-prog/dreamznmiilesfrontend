@@ -1,0 +1,266 @@
+.bestplacessection {
+  margin-top: 70px;
+  background-color: #fff;
+}
+
+/* Tablet devices (<= 991px) */
+@media (max-width: 991px) {
+  .bestplacessection {
+    margin-top: 200px !important;
+  }
+}
+
+/* Mobile devices (<= 768px) */
+@media (max-width: 768px) {
+  .bestplacessection {
+    margin-top: 380px !important;
+  }
+
+  .bestplacessection .heading-section h2 {
+    font-size: 24px;
+  }
+
+  .bestplacessection .heading-section p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .bestplacessection .project {
+    margin-bottom: 30px;
+  }
+
+  .bestplacessection .text h3 {
+    font-size: 16px;
+  }
+
+  .bestplacessection .text span,
+  .bestplacessection .price {
+    font-size: 14px;
+  }
+
+  .bestplacessection .star {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Extra small devices (<= 576px) */
+@media (max-width: 576px) {
+  .bestplacessection {
+    margin-top: 400px !important;
+  }
+
+  .bestplacessection .col-md-6 {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  .bestplacessection .project .img img {
+    height: auto;
+    width: 100%;
+  }
+
+  .bestplacessection .text {
+    padding: 10px;
+  }
+
+  .bestplacessection .text h3 a {
+    font-size: 15px;
+  }
+}
+/* Popup Modal Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal content */
+.popup-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.popup-img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 5px; 
+}
+
+/* Close button */
+.popup-close {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  background: #fff;
+  color: #000;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  z-index: 10000;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+@media (max-width: 768px) {
+  .bestplacessection {
+    margin-top: 380px !important;
+    padding-top: 80px; /* 👈 Add this */
+  }
+}
+
+@media (max-width: 576px) {
+  .bestplacessection {
+    margin-top: 290px !important;
+    padding-top: 100px; /* 👈 Increase top padding on smaller screens */
+  }
+}
+.see-all-link-wrapper {
+  margin-top: 0px;
+  margin-bottom: 40px;
+}
+
+.see-all-link {
+  font-size: 20px;
+  font-weight: 600;
+  color: #153245; 
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.see-all-link:hover {
+  color:#153245; 
+  text-decoration: none;
+}
+
+.see-all-link .arrow {
+  margin-left: 5px;
+  transition: none;
+}
+
+/* 📱 Tablet and below (<= 991px) */
+@media (max-width: 991px) {
+  .see-all-link-wrapper {
+    margin-bottom: 30px;
+  }
+
+  .see-all-link {
+    font-size: 18px;
+  }
+}
+
+/* 📱 Mobile devices (<= 768px) */
+@media (max-width: 768px) {
+  .see-all-link-wrapper {
+    margin-top:0px; 
+    margin-bottom: 25px;
+  }
+
+  .see-all-link {
+    font-size: 16px;
+  }
+}
+
+/* 📱 Extra small devices (<= 480px) */
+@media (max-width: 480px) {
+  .see-all-link-wrapper {
+    margin-bottom: 20px;
+  }
+
+  .see-all-link {
+    font-size: 15px;
+  }
+}
+.location-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(21, 50, 69, 0.4); /* semi-transparent glass effect */
+  backdrop-filter: blur(10px);       /* blur background behind the badge */
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2); /* subtle border for depth */
+  color: white;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* slightly stronger shadow */
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 5;
+  letter-spacing: 0.5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  /* Optional hover effect for more interactivity */
+  cursor: default;
+}
+
+.location-badge i {
+  font-size: 16px;
+}
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .location-badge {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .location-badge i {
+    font-size: 14px;
+  }
+}
+.bestplaces-loader-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 40vh; /* centers vertically */
+}
+
+.bestplaces-loader {
+  border: 4px solid #f3f3f3; /* light gray */
+  border-top: 4px solid #153245; /* primary color */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.bestplacessection .no-packages-wrapper {
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  align-items: center;     /* vertical centering within container */
+  width: 100%;
+  min-height: 150px;       /* adjust height as needed */
+  padding: 20px;
+}
+
+.bestplacessection .no-packages-message {
+  text-align: center;
+  font-size: 14px; /* small text */
+  color: #555;     /* softer color */
+  margin: 0;
+}
+
+
+
+
+
+
+
+

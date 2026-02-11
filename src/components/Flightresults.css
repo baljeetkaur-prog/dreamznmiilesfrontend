@@ -1,0 +1,380 @@
+.flight-results-page {
+  max-width: 1100px;
+  margin: 8rem auto; 
+  padding: 0 10px;
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+}
+
+.flight-results-page h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Sorting / Filters */
+.flight-filters {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  gap: 0.4rem;
+  color: #000;
+}
+
+.flight-filters label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.flight-filters select {
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  border: 1px solid #0077b6;
+  background-color: #f7f7f7;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.85rem;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.flight-filters select:hover {
+  background-color: #ececec;
+  border-color: #005f8c;
+}
+
+.flight-filters select:focus {
+  outline: none;
+  border-color: #005f8c;
+  box-shadow: 0 0 3px rgba(0, 95, 140, 0.3);
+}
+
+/* Flights List */
+.flights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.flight-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.flight-card:hover {
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Flight Header */
+.flight-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  padding: 4px 10px;
+  background-color: #0077b6;
+  color: white;
+  border-radius: 8px;
+}
+
+.airline-logo-name {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.airline-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+}
+
+.airline-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(1.2) contrast(1.2);
+}
+
+.flight-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.flight-meta p {
+  font-size: 0.8rem;
+  color: #fff;
+}
+
+/* Star rating */
+.flight-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+   margin-top: 0;
+}
+.flight-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* keep content right-aligned */
+  padding-top: 4px;      /* add a little top padding */
+}
+
+.flight-number {
+  font-size: 0.95rem;    /* slightly larger text */
+  font-weight: 600;
+  margin-bottom: 2px;    /* minimal space before star rating */
+  color: #fff;
+}
+
+
+.flight-rating span {
+  background-color: #f9c74f;
+  color: #000;
+  padding: 5px;
+  border-radius: 5px;
+  font-weight: 800;
+  padding-left: 5px; 
+  margin-left: 5px; 
+  font-size: 0.7rem;
+  margin-bottom: 10px; 
+}
+
+/* Flight Timing */
+.flight-timing {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px dashed #ddd;
+  border-bottom: 1px dashed #ddd;
+  padding: 0.3rem 0.5rem;
+  margin-bottom: 0.4rem;
+  background-color: #f9f9f9;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  flex-wrap: nowrap;
+}
+
+.timing-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+  flex-shrink: 1;
+  white-space: nowrap;
+}
+
+.timing-block strong {
+  font-size: 0.95rem;
+  color: #000;
+}
+
+.arrow {
+  font-size: 1.2rem;
+  color: #000;
+  margin: 0 0.6rem;
+}
+
+.duration {
+  font-size: 0.8rem;
+  color: #555;
+  text-align: center;
+  min-width: 70px;
+  flex-shrink: 1;
+  white-space: nowrap;
+}
+
+.duration p:last-child {
+  font-weight: 800;
+  background-color: #8ffeff;
+  padding: 2px 6px;
+  display: inline-block;
+  border-radius: 4px;
+  border: 1px solid #bad2d3;
+  text-transform: uppercase;
+  margin-top: 0.2rem;
+  white-space: nowrap;
+}
+
+/* Services / Fare Cards */
+.services-cards {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 140px;
+  border: 1px solid #0077b6;
+  border-radius: 8px;
+  padding: 0.8rem;
+  text-align: center;
+  background-color: #e6f2ff;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 1px 6px rgba(0, 119, 182, 0.15);
+}
+
+.service-card h4 {
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+  color: #000;
+}
+
+.service-card p {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.service-card ul {
+  list-style-type: disc;
+  padding-left: 0.8rem;
+  text-align: left;
+  margin-bottom: 0.4rem;
+  font-size: 0.75rem;
+}
+
+.service-card li {
+  font-size: 0.75rem;
+  margin-bottom: 0.15rem;
+}
+
+.book-btn {
+  background-color: #0077b6;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-top: auto;
+  transition: background-color 0.2s;
+}
+
+.book-btn:hover {
+  background-color: #005f8c;
+}
+
+/* Best Value Badge */
+.badge {
+  background-color: #f9c74f;
+  color: #000;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .flight-timing {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .services-cards {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .timing-block, .duration {
+    width: auto;
+  }
+
+  .flight-filters {
+    justify-content: center;
+  }
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .flight-timing {
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.8rem; /* smaller font */
+  }
+
+  .services-cards {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .timing-block, 
+  .duration {
+    width: auto;
+    font-size: 0.8rem; /* reduced */
+  }
+
+  .flight-filters {
+    justify-content: center;
+    font-size: 0.75rem; /* smaller filter text */
+  }
+
+  .flight-results-page h2 {
+    font-size: 1.1rem; /* smaller heading */
+  }
+
+  .flight-header h3 {
+    font-size: 0.9rem;
+  }
+
+  .flight-meta p,
+  .flight-number {
+    font-size: 0.75rem;
+  }
+
+  .flight-rating span {
+    font-size: 0.65rem;
+    padding: 3px 5px;
+  }
+
+  .service-card h4 {
+    font-size: 0.85rem;
+  }
+
+  .service-card p {
+    font-size: 0.8rem;
+  }
+
+  .service-card ul,
+  .service-card li {
+    font-size: 0.7rem;
+  }
+
+  .book-btn {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.5rem;
+  }
+
+  .badge {
+    font-size: 0.65rem;
+    padding: 0.1rem 0.3rem;
+  }
+}
+

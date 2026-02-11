@@ -1,0 +1,702 @@
+/* ===================== */
+/* Flight Page Container */
+/* ===================== */
+.flight-page {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+/* ===================== */
+/* Hero Section */
+/* ===================== */
+.flight-hero {
+  position: relative;
+  height: 500px; /* slightly smaller for compactness */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(135, 206, 250, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 12px 24px;
+  width: 90%;
+  max-width: 500px;
+  margin-top: 10px;
+  text-align: center;
+  color: #111;
+}
+
+.hero-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* ===================== */
+/* Flight Search Form */
+/* ===================== */
+.flight-search-form {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.flight-type-toggle {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.flight-type-toggle label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #222;
+  cursor: pointer;
+}
+
+.flight-type-toggle input[type="radio"] {
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.flight-inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.flight-inputs input,
+.flight-inputs select {
+  padding: 7px 10px;
+  font-size: 0.85rem;
+  border: 1px solid #ccc;
+  outline: none;
+  background: rgba(255 255 255 / 0.95);
+  transition: border-color 0.3s ease;
+}
+
+.flight-inputs input::placeholder {
+  color: #888;
+}
+
+.flight-inputs input:focus,
+.flight-inputs select:focus {
+  border-color: #0077b6;
+}
+
+.flight-search-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #0077b6;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.flight-search-btn:hover {
+  background: #005f87;
+}
+
+/* ===================== */
+/* Deals Section */
+/* ===================== */
+.flight-info-section {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 15px;
+}
+
+.flight-info-section h2 {
+  margin-bottom: 1rem;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #222;
+}
+
+.flight-deals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.deal-card {
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.deal-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.deal-card p {
+  padding: 8px;
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0;
+}
+
+/* ===================== */
+/* Extra Info Section */
+/* ===================== */
+.flight-info-extra {
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: left;
+  color: #555;
+}
+
+.flight-info-extra h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: #222;
+  font-weight: 700;
+}
+
+.flight-info-extra p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* Benefits List */
+.benefits-list {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.benefit-item {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  padding: 1rem 1rem;
+  width: 130px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.benefit-item .icon-wrapper {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #4a90e2;
+  color: #fff;
+  font-size: 24px;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 3px 8px rgba(74,144,226,0.4);
+}
+
+.benefit-item p {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #555;
+}
+
+/* ===================== */
+/* FAQ Section */
+/* ===================== */
+.flight-faq {
+  max-width: 850px;
+  margin: 2rem auto 3rem;
+  padding: 0 10px;
+}
+
+.flight-faq h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  text-align: center;
+  color: #222;
+}
+
+.flight-faq details {
+  background: #fff;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.flight-faq details[open] {
+  background: #f5f7fb;
+}
+
+.flight-faq summary {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #444;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  outline: none;
+}
+
+.flight-faq summary::before {
+  content: "▶";
+  display: inline-block;
+  margin-right: 6px;
+  font-size: 0.9rem;
+  color: #888;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.flight-faq details[open] summary::before {
+  transform: rotate(90deg);
+  color: #555;
+}
+
+.flight-faq p {
+  font-size: 0.93rem;
+  color: #555;
+  margin-top: 6px;
+  padding-left: 16px;
+  line-height: 1.4;
+}
+/* ===================== */
+/* Responsive Styles */
+/* ===================== */
+
+/* Large Tablets & Small Desktops */
+@media (max-width: 1200px) {
+  .flight-hero {
+    height: 420px;
+  }
+
+  .overlay {
+    max-width: 420px;
+  }
+
+  .flight-info-section,
+  .flight-info-extra,
+  .flight-faq {
+    padding: 0 20px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .flight-hero {
+    height: 380px;
+    padding: 0 15px;
+  }
+
+  .overlay {
+    max-width: 380px;
+    padding: 14px 20px;
+  }
+
+  .hero-title {
+    font-size: 1.3rem;
+  }
+
+  .flight-inputs {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .flight-deals {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .benefits-list {
+    gap: 1.5rem;
+  }
+
+  .benefit-item {
+    width: 120px;
+  }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .flight-hero {
+    height: 320px;
+  }
+
+  .overlay {
+    width: 95%;
+    max-width: 350px;
+    padding: 12px 18px;
+  }
+
+  .hero-title {
+    font-size: 1.15rem;
+  }
+
+  .flight-inputs {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .flight-search-btn {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+
+  .deal-card img {
+    height: 140px;
+  }
+
+  .benefit-item {
+    width: 110px;
+    padding: 0.8rem;
+  }
+
+  .benefit-item p {
+    font-size: 0.9rem;
+  }
+
+  .flight-faq summary {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .flight-hero {
+    height: 260px;
+  }
+
+  .overlay {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 14px;
+  }
+
+  .hero-title {
+    font-size: 1rem;
+  }
+
+  .flight-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .flight-inputs input,
+  .flight-inputs select {
+    font-size: 0.85rem;
+    padding: 6px 8px;
+  }
+
+  .flight-search-btn {
+    font-size: 0.9rem;
+    padding: 9px;
+  }
+
+  .deal-card img {
+    height: 120px;
+  }
+
+  .deal-card p {
+    font-size: 0.85rem;
+  }
+
+  .benefits-list {
+    gap: 1rem;
+  }
+
+  .benefit-item {
+    width: 100px;
+    padding: 0.7rem;
+  }
+
+  .benefit-item .icon-wrapper {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+  .flight-faq summary {
+    font-size: 0.9rem;
+  }
+
+  .flight-faq p {
+    font-size: 0.85rem;
+  }
+}
+
+/* Extra Small Phones (<= 400px) */
+@media (max-width: 400px) {
+  .flight-hero {
+    height: 220px;
+  }
+
+  .overlay {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .hero-title {
+    font-size: 0.9rem;
+  }
+
+  .flight-search-btn {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+
+  .deal-card img {
+    height: 100px;
+  }
+
+  .deal-card p {
+    font-size: 0.8rem;
+  }
+
+  .benefit-item {
+    width: 90px;
+    padding: 0.6rem;
+  }
+
+  .benefit-item p {
+    font-size: 0.8rem;
+  }
+
+  .flight-faq summary {
+    font-size: 0.85rem;
+  }
+
+  .flight-faq p {
+    font-size: 0.8rem;
+  }
+}
+.flightsubmit-btn {
+  background-color: #fff; 
+  color: #000;
+  padding: 14px 35px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 90px; 
+}
+.premium-section {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 4rem 2rem;
+  text-align: center;
+  background: linear-gradient(145deg, #F7F0E6 0%, #fff 100%);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(21, 50, 69, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative subtle gradient divider */
+.premium-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 80%;
+  height: 3px;
+  background: linear-gradient(to right, transparent, #153245, transparent);
+  transform: translateX(-50%);
+  opacity: 0.2;
+}
+
+.premium-section h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 3rem;
+  color: #153245;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+.premium-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  transition: all 0.4s ease;
+}
+
+.item .icon {
+  font-size: 50px;
+  color: #F7F0E6;
+  background: #153245;
+  padding: 14px;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(21, 50, 69, 0.25);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+/* Icon hover effects */
+.item:hover .icon {
+  background: linear-gradient(135deg, #153245, #005f73);
+}
+
+/* Subtle glowing ring on hover */
+.item .icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(21, 50, 69, 0.4);
+  transition: box-shadow 0.4s ease;
+}
+.item:hover .icon::after {
+  box-shadow: 0 0 18px 4px rgba(21, 50, 69, 0.3);
+}
+
+.item p {
+  font-size: 1.05rem;
+  color: #153245;
+  line-height: 1.7;
+  text-align: left;
+  flex: 1;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .premium-items {
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .item {
+    flex: 1 1 calc(50% - 2rem);
+    justify-content: center;
+  }
+
+  .item p {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .premium-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .item {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .item p {
+    text-align: center;
+  }
+}
+/* === Normalize date inputs to match other fields === */
+input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  padding: 12px 40px 12px 40px; /* same as text inputs */
+  height: 48px; /* match other input height */
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #333;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+/* icon positioning fix for date inputs */
+.input-group input[type="date"] {
+  padding-left: 40px !important;
+}
+
+/* On focus */
+input[type="date"]:focus {
+  border-color: #153245;
+  outline: none;
+}
+
+/* Make date inputs look clean on mobile (remove calendar icon inconsistencies) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.3);
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+/* Match height in responsive screens */
+@media (max-width: 768px) {
+  input[type="date"] {
+    font-size: 0.9rem;
+    height: 44px;
+    padding: 10px 38px;
+  }
+}
+.input-group input,
+.input-group select,
+.input-group textarea {
+  height: 48px;
+  width: 100%;
+  box-sizing: border-box;
+}
+/* === Fix for textarea icon disappearing on small screens === */
+.textarea-group {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+.textarea-group .textarea-icon {
+  position: absolute;
+  top: 16px;
+  left: 14px;
+  color: #153245;
+  font-size: 18px;
+  z-index: 2;
+}
+
+/* Give padding to textarea so text doesn’t overlap icon */
+.textarea-group textarea {
+  width: 100%;
+  padding: 14px 14px 14px 44px; /* left padding for icon space */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* On small screens */
+@media (max-width: 768px) {
+  .textarea-group .textarea-icon {
+    top: 12px;
+    left: 12px;
+    font-size: 16px;
+  }
+
+  .textarea-group textarea {
+    padding: 12px 12px 12px 40px;
+    font-size: 0.9rem;
+  }
+}
+
+

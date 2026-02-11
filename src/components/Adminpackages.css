@@ -1,0 +1,207 @@
+.package-form-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 100%;
+}
+
+.package-form-title {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 20px; 
+}
+
+.package-form .form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.package-form input,
+.package-form textarea {
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.package-form textarea {
+  min-height: 80px;
+}
+.package-form input:focus,
+.package-form textarea:focus{
+  outline: none; 
+  border-color: #3b82f6;
+}
+
+.itinerary-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.itinerary-group input,
+.itinerary-group textarea {
+  flex: 1;
+  height: 40px !important; 
+  width: 200px !important; 
+}
+
+.btn-add-day,
+.btn-submit {
+  background-color: #4B49AC;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.btn-add-day {
+  background-color: #6c63ff;
+}
+.btn-add-day:focus, 
+.btn-submit:focus{
+  outline: none; 
+}
+.adminpackagebtn-cancel {
+  background-color: #f8f9fa; /* soft grey background */
+  color: #000; /* black text */
+  border: none;
+  border: 1px solid #000; 
+  padding: 0.3rem 0.6rem; /* small padding */
+  border-radius: 5px;
+  font-size: 0.85rem; /* slightly smaller font */
+  cursor: pointer;
+  margin-left: 0.5rem; /* small gap from inputs */
+  align-self: center; /* align with top of input group */
+  transition: background 0.2s;
+}
+
+.adminpackagebtn-cancel:hover {
+  background-color: #d5d5d5; /* slightly darker on hover */
+}
+
+.selected-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.selected-files div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* center images and text */
+  width: 80px;                /* fixed width for all containers */
+  height: 110px;              /* fixed height to accommodate image + filename */
+  overflow: hidden;           /* prevents wrapping from breaking layout */
+}
+
+.selected-files img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  display: block;
+}
+
+.selected-files .file-name {
+  font-size: 10px;
+  text-align: center;
+  margin-top: 4px;
+  white-space: nowrap;       /* prevent filename from wrapping */
+  text-overflow: ellipsis;   /* show ... for long names */
+  overflow: hidden;
+}
+.required-star {
+  color: red;
+  margin-left: 4px;
+  font-size: 14px;
+  vertical-align: top;
+}
+.enquiry-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.enquiry-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.enquiry-table th,
+.enquiry-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  color: #000; 
+}
+
+.enquiry-table th {
+  background: #f4f4f4;
+  font-weight: 600;
+  color: #000; 
+}
+
+.enquiry-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.pagination button:hover {
+  background: #0077b6;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  background: #eee;
+  cursor: not-allowed;
+}
+
+.pagination .active {
+  background: #0077b6;
+  color: #fff;
+  font-weight: bold;
+}
+.itinerary-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Make textarea full width */
+.itinerary-group textarea {
+  flex-basis: 100%;
+  min-height: 80px;
+}
+
+/* Wrap file input to full width and move it to next line */
+.itinerary-group .activity-file-input {
+  flex-basis: 100%;
+  margin-top: 0.3rem;
+}
+
+
+
+
+

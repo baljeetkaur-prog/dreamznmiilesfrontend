@@ -1,0 +1,344 @@
+/* Container */
+.adashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #F5F7FF;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Main */
+.adashboard-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content */
+.adashboard-content {
+  padding: 1rem 1.5rem;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Heading */
+.adashboard-heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.adashboard-subheading {
+  color: #6c757d;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Welcome Section */
+.adashboard-welcome-section {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+  gap: 0.8rem;
+}
+
+.adashboard-welcome-box {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.adashboard-welcome-box h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.adashboard-welcome-box p {
+  margin: 0.3rem 0 0 0;
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+/* Welcome Body (Image + Stats) */
+.adashboard-welcome-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Image */
+.adashboard-welcome-image {
+  flex: 1;
+  min-width: 200px;
+}
+
+.adashboard-welcome-image img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Cards Section */
+.adashboard-welcome-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* smaller min width for more cards in row */
+  gap: 15px;
+  width: 100%; /* ensure container takes full width */
+  max-width: 100%;
+}
+
+/* Stats cards full width */
+.adashboard-stat-card {
+  width: 100%; /* fill grid column */
+  text-align: center;
+}
+
+
+
+.adashboard-stat-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.adashboard-stat-card .adashboard-stat-icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.4rem;
+}
+
+.adashboard-stat-card .adashboard-stat-title {
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+  font-weight: 600;
+}
+
+.adashboard-stat-card .adashboard-stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 0.2rem;
+}
+
+/* Card Colors */
+.adashboard-stat-card.bg-blue-light { background-color: #7DA0FA; }
+.adashboard-stat-card.bg-blue-dark  { background-color: #4747A1; }
+.adashboard-stat-card.bg-purple     { background-color: #7978E9; }
+.adashboard-stat-card.bg-pink       { background-color: #F3797E; }
+
+/* Table */
+.adashboard-table-container {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  padding: 1rem;
+  margin-top: 1.5rem;
+}
+
+.adashboard-table-heading {
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.adashboard-table-scroll {
+  overflow-x: auto;
+}
+
+.adashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.adashboard-table th,
+.adashboard-table td {
+  padding: 8px;
+  text-align: left;
+  color: #000; 
+}
+
+.adashboard-table thead tr {
+  background: #f1f1f1;
+}
+
+.adashboard-table tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+.adashboard-no-data {
+  text-align: center;
+  padding: 0.8rem;
+  color: #6c757d;
+}
+
+/* Footer */
+.adashboard-footer {
+  margin-top: 1.5rem;
+  color: #6c757d;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+/* Charts */
+.adashboard-charts {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.adashboard-chart-left,
+.adashboard-chart-right {
+  flex: 1;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.adashboard-chart-left h5,
+.adashboard-chart-right h5 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Analytics */
+.adashboard-analytics-calendar {
+  display: flex;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.adashboard-analytics-left,
+.adashboard-calendar-right {
+  flex: 1;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.adashboard-analytics-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.adashboard-analytics-card {
+  background: #F5F7FF;
+  padding: 10px 14px;
+  border-left: 4px solid #7DA0FA;
+}
+
+.adashboard-analytics-card h6 {
+  margin: 0;
+  font-size: 13px;
+  color: #4747A1;
+}
+
+.adashboard-analytics-card p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Calendar */
+.react-calendar {
+  width: 100% !important;
+  border: none !important;
+  background: none !important;
+}
+
+.react-calendar__tile--now {
+  background: #7978E9 !important;
+  color: #fff !important;
+  border-radius: 50%;
+}
+
+/* =======================
+   Responsive Dashboard
+======================= */
+
+/* Small tablets and mobile */
+@media (max-width: 1024px) {
+  .adashboard-welcome-body {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .adashboard-welcome-cards {
+    grid-template-columns: 1fr;
+    max-width: 100% !important; 
+  }
+
+  .adashboard-charts {
+    flex-direction: column;
+  }
+
+  .adashboard-analytics-calendar {
+    flex-direction: column;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+  .adashboard-container {
+    flex-direction: column;
+  }
+
+  .adashboard-content {
+    padding: 0.8rem 1rem;
+  }
+
+  .adashboard-stat-card {
+    width: 100%;
+  }
+
+  .adashboard-table-container {
+    padding: 0.8rem;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .adashboard-heading {
+    font-size: 1.3rem;
+  }
+
+  .adashboard-subheading {
+    font-size: 0.8rem;
+  }
+
+  .adashboard-welcome-box h4 {
+    font-size: 1rem;
+  }
+
+  .adashboard-welcome-box p {
+    font-size: 0.75rem;
+  }
+
+  .adashboard-analytics-card h6 {
+    font-size: 12px;
+  }
+
+  .adashboard-analytics-card p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 1200px) {
+  .adashboard-welcome-cards {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .adashboard-welcome-cards {
+    grid-template-columns: 1fr; /* single column on tablets */
+  }
+}
+
+
+
+

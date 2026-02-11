@@ -1,0 +1,26 @@
+.ftco-footer-social li a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.ftco-footer-social li {
+  list-style: none;
+}
+.ftco-footer-social {
+  pointer-events: none; /* Temporary for testing */
+}
+/* Remove excessive top padding on small screens */
+@media (max-width: 768px) {
+  .ftco-footer.ftco-footer-2 {
+    padding-top: 1rem; /* reduce default padding-top */
+  }
+
+  .ftco-footer .ftco-footer-widget:first-child {
+    margin-top: 0; /* remove any extra margin above logo */
+  }
+}
+

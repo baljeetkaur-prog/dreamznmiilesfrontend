@@ -1,0 +1,181 @@
+/* Reset & Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, a {
+  font-family: 'Poppins', sans-serif;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Main Navbar */
+/* Glass Navbar Effect */
+.main-navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background-color: #153245; /* solid dark blue */
+  transition: all 0.3s ease;
+}
+
+/* Glass effect on scroll */
+.main-navbar.scrolled {
+  background-color: rgba(21, 50, 69, 0.95); /* darker tint */
+  backdrop-filter: blur(10px); /* glass effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15); /* subtle border */
+}
+
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0.8rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo img {
+  height: 65px;
+  object-fit: contain;
+   filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.4));
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  position: static; /* ✅ Ensures navbar has height */
+}
+
+
+
+.nav-links a {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+.navbook-btn {
+background-color: #F7F0E6; 
+  color: #153245 !important;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Transform on open */
+.rotate1 {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+/* Active Navbar Link */
+.nav-links a.active {
+  background-color: #005f91 !important; /* darker blue for active */
+  color: #fff !important;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+}
+
+/* Optional hover effect for active link */
+.nav-links a.active:hover {
+  background-color: #004c75; /* slightly darker on hover */
+}
+
+.rotate2 {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.hide {
+  opacity: 0;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #f9f9f9;
+    color: black; 
+    flex-direction: column;
+    padding: 1rem 2rem;
+    gap: 1rem;
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    width: 100%;
+    text-align: left;
+    font-size: 1rem;
+    color: black; 
+  }
+    .nav-links a:hover {
+    width: 100%;
+    text-align: left;
+    font-size: 1rem;
+    color: black; 
+  }
+
+  .navbook-btn {
+    text-align: center;
+  }
+}
+
+@media (max-width: 991px) {
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #f9f9f9;
+    flex-direction: column;
+    padding: 1rem 1.25rem; /* Slightly smaller padding */
+    gap: 1rem;
+    display: none;
+    width: 100vw; /* Ensure it doesn't exceed viewport width */
+    overflow-x: hidden; /* Prevent overflow */
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}

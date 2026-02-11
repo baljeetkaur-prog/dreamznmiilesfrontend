@@ -1,0 +1,71 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden; /* only hide horizontal overflow */
+  overscroll-behavior: none;
+}
+
+#root, .scroll-wrapper {
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: none;
+}
+
+.scroll-wrapper {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+footer, .ftco-footer {
+  margin-top: auto;
+  overscroll-behavior: none !important;
+  padding-bottom: 50px; /* Ensure enough content to avoid bounce */
+}
+
+/* Disable parallax/scrollax on mobile to reduce interference */
+@media (max-width: 767px) {
+  [data-stellar-background-ratio],
+  [data-scrollax] {
+    background-attachment: scroll !important; /* Disable parallax on mobile */
+    transform: none !important; /* Prevent Scrollax transforms */
+  }
+}
+
+.page-loader {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-wrap {
+  width: 100%;
+  height: calc(var(--vh, 1vh) * 100);
+  min-height: calc(var(--vh, 1vh) * 100);
+  height: 100dvh;
+  min-height: 100dvh;
+  position: relative;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+
+.ftco-footer-social li a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.ftco-footer-social li {
+  list-style: none;
+}

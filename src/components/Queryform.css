@@ -1,0 +1,478 @@
+.query-container {
+  width: 1200px; /* Or whatever your site-wide .container uses */
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 50px; 
+  padding: 50px 16px; /* consistent with navbar's side padding */
+  /* Other styles stay same */
+  background: rgba(255, 255, 255, 0.92); 
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 119, 182, 0.15);
+  position: relative;
+  z-index: 1;
+}
+
+
+.query-section {
+ background:  #153245; 
+  padding: 100px 20px;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Decorative Dotted Background */
+.query-section::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background-image: radial-gradient(#F7F0E6 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.1;
+  top: -40px;
+  left: -40px;
+  z-index: 0;
+}
+
+.query-section::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background-image: radial-gradient(#F7F0E6 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.1;
+  bottom: -60px;
+  right: -60px;
+  z-index: 0;
+}
+.query-section::before,
+.query-section::after {
+  background-image: radial-gradient(#F7F0E6 1.5px, transparent 1.5px); /* brighter dots */
+  background-size: 18px 18px; /* slightly tighter pattern */
+  opacity: 0.30; /* increase visibility */
+}
+.query-section::before {
+  animation: moveDots1 40s linear infinite;
+}
+
+.query-section::after {
+  animation: moveDots2 40s linear infinite;
+}
+
+@keyframes moveDots1 {
+  0% { transform: translate(0, 0); }
+  50% { transform: translate(60px, 60px); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes moveDots2 {
+  0% { transform: translate(0, 0); }
+  50% { transform: translate(-60px, -60px); }
+  100% { transform: translate(0, 0); }
+}
+
+.query-container {
+  max-width: 1060px;
+  width: 100%;
+  background: #fff; 
+  padding: 50px 40px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 119, 182, 0.15);
+  position: relative;
+  z-index: 1;
+}
+
+.query-title {
+    color: #1a1a1a;
+    font-size: 2.4rem;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    text-align: center;
+}
+
+.query-subtext {
+  margin-bottom: 30px;
+  text-align: center;
+      font-size: 1.05rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.query-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.query-form input,
+.query-form textarea, .query-form select {
+  flex: 1;
+  min-width: 250px;
+  padding: 14px 16px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 1rem;
+  background-color: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.query-form input:focus,
+.query-form textarea:focus,
+.query-form select:focus {
+  border: 1px solid #153245; /* simple dark border */
+  outline: none;              /* remove default outline */
+  box-shadow: none;           /* remove glow / scaling */
+}
+
+.query-form textarea {
+  width: 100%;
+  height: 140px;
+  resize: vertical;
+}
+
+.query-form button {
+  background: #153245;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.query-form button:hover {
+  background: #254b64;
+}
+
+.contact-note {
+  margin-top: 25px;
+  font-size: 0.95rem;
+  color: #555;
+  text-align: center;
+}
+
+.contact-note a {
+  color: #153245;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-note a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .query-container {
+    padding: 30px 20px;
+  }
+
+  .query-title {
+    font-size: 1.7rem;
+  }
+}
+/* New Layout Without Modifying Existing CSS */
+.dual-column {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.info-card {
+  flex: 1 1 280px;
+  background-color: #f1f5f9;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  min-width: 280px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  background-color: #e0e7ef;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.tabs button.active {
+  background-color: #153245;
+  color: white;
+}
+
+.info-content h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #003f63;
+}
+
+.info-content p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Form wrapper width control */
+.form-wrapper {
+  flex: 2 1 500px;
+  min-width: 320px;
+}
+.input-wrapper {
+  flex: 1 1 0; /* grow and shrink equally, base width 0 */
+  min-width: 0; /* important to allow shrinking */
+  position: relative;
+}
+
+.input-wrapper input,
+.input-wrapper textarea, .input-wrapper select {
+  width: 100%;
+  padding-right: 40px; /* Make space for icon */
+  box-sizing: border-box; 
+}
+
+.query-input-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #153245; 
+  
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.textarea-wrapper {
+  width: 100%;
+}
+
+.textarea-icon {
+  top: 20px;
+  right: 16px;
+}
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+/* Extra responsiveness for small devices */
+@media (max-width: 600px) {
+  .query-title {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .query-subtext {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .query-container {
+    padding: 24px 16px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .input-wrapper {
+    min-width: 100%;
+  }
+
+  .query-form input,
+  .query-form textarea, .query-form select {
+    font-size: 0.95rem;
+    padding: 12px 14px;
+  }
+
+  .query-form button {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .contact-note {
+    font-size: 0.85rem;
+  }
+
+  .query-input-icon {
+    font-size: 0.9rem;
+    right: 12px;
+     right: 16px !important;
+  top: 18px !important;
+  }
+
+  .textarea-icon {
+    top: 16px;
+    right: 14px;
+  }
+}
+
+/* Ultra small screens (e.g., older phones < 380px) */
+@media (max-width: 380px) {
+  .query-title {
+    font-size: 1.2rem;
+  }
+
+  .query-subtext {
+    font-size: 0.85rem;
+  }
+
+  .query-form button {
+    font-size: 0.85rem;
+  }
+
+  .query-form input,
+  .query-form textarea {
+    font-size: 0.85rem;
+    padding: 10px 12px;
+  }
+
+  .query-input-icon {
+    font-size: 0.8rem;
+     right: 14px !important;
+  top: 16px !important;
+  }
+}
+.input-wrapper input[type="date"] {
+  position: relative;
+  padding-right: 10px; /* leave space for the native calendar icon */
+
+}
+/* Make date inputs same as other fields */
+.query-form input[type="date"] {
+  flex: 1;
+  min-width: 250px;
+  padding: 14px 16px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 1rem;
+  background-color: #f9fafb;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Adjust for smaller screens */
+@media (max-width: 768px) {
+  .query-form input[type="date"] {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 0.95rem;
+  }
+}
+/* Make date inputs match other fields only on small screens */
+@media (max-width: 768px) {
+  .query-form input[type="date"] {
+    padding: 12px 16px; /* same padding as other inputs */
+    font-size: 0.95rem; /* match smaller input text */
+    border: 1.5px solid #cbd5e1;
+    background-color: #f9fafb;
+    box-sizing: border-box;
+  }
+
+  /* Add consistent focus effect */
+  .query-form input[type="date"]:focus {
+    border-color: #0077b6;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(0, 119, 182, 0.15);
+  }
+}
+/* Only on small screens */
+@media (max-width: 768px) {
+  .query-form input[type="date"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding: 0 16px;        /* remove vertical padding */
+    height: 44px;            /* fix the height */
+    font-size: 0.95rem;
+    line-height: 1.2;        /* ensures text is vertically centered */
+    border: 1.5px solid #cbd5e1;
+    background-color: #f9fafb;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 768px) {
+  .query-form input,
+  .query-form textarea,
+  .query-form select {
+    border-radius: 0 !important;
+  }
+}
+.query-form select,
+.input-wrapper .react-select__control {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  width: 100% !important;
+}
+
+/* Textarea wrapper */
+.textarea-wrapper {
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  .input-wrapper,
+  .textarea-wrapper,
+  .query-form select,
+  .query-form input,
+  .query-form textarea {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+
+  .query-form button {
+    width: 100% !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+

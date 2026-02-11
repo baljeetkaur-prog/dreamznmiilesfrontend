@@ -1,0 +1,62 @@
+.yatra-gallery-section {
+  background: rgba(30, 30, 30, 0.95);
+  padding: 60px 0;
+  color: white;
+}
+
+.services-heading {
+  color: #fff;
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Masonry wrapper fade-in */
+.masonry-wrapper {
+   opacity: 1; 
+  transition: opacity 0.6s ease;
+}
+.masonry-wrapper.loaded {
+  opacity: 1;
+}
+
+/* Masonry Grid */
+.my-masonry-grid {
+  display: flex;
+  margin-left: -20px;
+  width: auto;
+}
+.my-masonry-grid_column {
+  padding-left: 20px;
+  background-clip: padding-box;
+}
+.my-masonry-grid_column > .gallery-card {
+  margin-bottom: 20px;
+}
+
+/* Card styling remains same */
+.gallery-card { break-inside: avoid; width: 100%; cursor: pointer; }
+.card-image-wrapper { position: relative; width: 100%; overflow: hidden; }
+.card-image-wrapper::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.15); z-index:1; pointer-events:none; }
+.card-image { width: 100%; height: auto; display: block; object-fit: cover; transition: transform 0.4s ease; }
+.card-overlay { position: absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; }
+.card-title { position: absolute; top:0; left:0; padding:15px; font-size:1.5rem; font-weight:700; color:white; text-shadow:2px 2px 5px rgba(0,0,0,0.8); z-index:2; }
+.card-desc { position: absolute; bottom:-100%; left:0; width:100%; padding:15px; background: rgba(0,0,0,0.6); color:#fff; font-size:0.95rem; transition:bottom 0.4s ease; }
+.gallery-card:hover .card-desc { bottom:0; }
+.hover-hint { position:absolute; bottom:10px; right:15px; font-size:0.8rem; color:#ffffffcc; background:rgba(0,0,0,0.4); padding:4px 8px; border-radius:5px; opacity:0.8; z-index:2; transition:opacity 0.3s ease; pointer-events:none; }
+.gallery-card:hover .hover-hint { opacity:0; }
+.card-overlay::after { content:''; position:absolute; bottom:0; left:0; width:100%; height:40%; background: linear-gradient(to top, rgba(0,0,0,0.6), transparent); pointer-events:none; z-index:1; }
+
+.card-overlay,
+.hover-hint {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.card-overlay.visible,
+.hover-hint.visible {
+  opacity: 1;
+}
+
